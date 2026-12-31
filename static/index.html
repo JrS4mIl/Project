@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>~*~ RetroBot 97 ~*~ Siber Sohbet Odasi</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <!-- Donem degistirme butonu: her iki modda da sayfanin en ustunde -->
+  <div class="era-bar">
+    <button type="button" id="era-toggle" class="era-toggle">&#9889; MODERNLESTIR &#9889;</button>
+  </div>
+
+  <div class="page">
+
+    <header class="header">
+      <!-- 1997 basligi -->
+      <div class="retro-only">
+        <h1 class="rainbow">*~*~ RetroBot 97 ~*~*</h1>
+        <p class="subtitle">Internetin en havali sohbet robotu!!! &nbsp;&#9733;&#9733;&#9733;</p>
+        <marquee class="marquee" scrollamount="6">
+          +++ SITEMIZE HOSGELDINIZ +++ RetroBot ile 7/24 sohbet edin! +++
+          Yeni: artik 56K modemlerle daha hizli! +++ Ziyaretciler defterini imzalamayi unutmayin! +++
+        </marquee>
+      </div>
+
+      <!-- 2030 basligi -->
+      <div class="modern-only">
+        <p class="eyebrow">2030 &middot; Kisisel Yapay Zeka</p>
+        <h1 class="modern-title">Nova</h1>
+        <p class="modern-subtitle">Seni anlayan, aninda cevap veren asistanin.</p>
+      </div>
+    </header>
+
+    <div class="layout">
+
+      <!-- 1997 yan menusu -->
+      <aside class="sidebar retro-only">
+        <div class="box">
+          <div class="box-title">MENU</div>
+          <ul>
+            <li><a href="#">&raquo; Ana Sayfa</a></li>
+            <li><a href="#">&raquo; Hakkimda</a></li>
+            <li><a href="#">&raquo; Linkler</a></li>
+            <li><a href="#">&raquo; Ziyaretci Defteri</a></li>
+          </ul>
+        </div>
+
+        <div class="box center">
+          <div class="box-title">ZIYARETCI</div>
+          <div class="counter" id="counter">000000</div>
+          <small>ziyaretci (1997'den beri)</small>
+        </div>
+
+        <div class="box center construction">
+          <span class="construction-text">&#128679; YAPIM ASAMASINDA &#128679;</span>
+          <small>Bu site her zaman gelisiyor!</small>
+        </div>
+      </aside>
+
+      <main class="window">
+        <div class="title-bar">
+          <span class="retro-only">&#128187; RetroBot97.exe - Sohbet</span>
+          <span class="modern-only modern-status"><span class="pulse"></span> Nova cevrimici</span>
+          <span class="title-buttons retro-only">
+            <button type="button" tabindex="-1">_</button>
+            <button type="button" tabindex="-1">&#9633;</button>
+            <button type="button" tabindex="-1">x</button>
+          </span>
+        </div>
+
+        <div class="chat-log" id="chat-log"></div>
+
+        <form class="chat-form" id="chat-form" autocomplete="off">
+          <input type="text" id="chat-input" maxlength="1000" required>
+          <button type="submit" id="send-button">GONDER</button>
+        </form>
+
+        <div class="status-bar" id="status-bar"></div>
+      </main>
+
+    </div>
+
+    <footer class="footer">
+      <div class="retro-only">
+        <hr>
+        <p>En iyi <b>Netscape Navigator 3.0</b> ile <b>800x600</b> cozunurlukte goruntulenir.</p>
+        <p>&copy; 1997 RetroBot Bilisim &bull; Bu sayfa <span class="blink">GeoCities</span> uzerinde yayindadir.</p>
+        <p><a href="mailto:webmaster@retrobot97.com">webmaster'a e-posta gonder</a></p>
+      </div>
+      <div class="modern-only">
+        <p>&copy; 2030 Nova &middot; Tum cihazlarinla senkronize</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

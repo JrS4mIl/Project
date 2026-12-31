@@ -1,0 +1,17 @@
+# Sanal ortam
+/Lib/
+/Scripts/
+/Include/
+/share/
+/pyvenv.cfg
+.venv/
+venv/
+
+# Gizli bilgiler
+.env
+
+# Diger
+__pycache__/
+*.pyc
+db.sqlite3
+.idea/
